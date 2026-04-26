@@ -1,0 +1,33 @@
+type WishlistEntry = 
+ record {
+   addedAt: Timestamp;
+   gameId: GameId;
+ };
+type Wishlist = vec WishlistEntry;
+type Timestamp = int;
+type Points = nat;
+type Player = 
+ record {
+   gamesCompleted: nat;
+   points: Points;
+   userId: text;
+   username: text;
+ };
+type LeaderboardEntry = 
+ record {
+   player: Player;
+   rank: nat;
+ };
+type GameId = text;
+type GameAction = 
+ variant {
+   purchase;
+   trial;
+ };
+service : {
+  addToWishlist: (gameId: text) -> ();
+  getLeaderboard: () -> (vec LeaderboardEntry) query;
+  getWishlist: () -> (Wishlist);
+  recordGameAction: (gameId: text, action: GameAction) -> ();
+  removeFromWishlist: (gameId: text) -> ();
+}

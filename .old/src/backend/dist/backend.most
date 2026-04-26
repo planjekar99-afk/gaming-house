@@ -1,0 +1,50 @@
+// Version: 1.0.0
+type Data__791452850<K, V> =
+  {var count : Nat__490723111; kvs : [var ?(K, V)]};
+type GameId__669134594 = Text;
+type GameId__975229555 = GameId__669134594;
+type Internal__8484328<K, V> =
+  {children : [var ?Node__46230540<K, V>]; data : Data__791452850<K, V>};
+type Leaf__809889148<K, V> = {data : Data__791452850<K, V>};
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Node__46230540<K, V> =
+  {#internal : Internal__8484328<K, V>; #leaf : Leaf__809889148<K, V>};
+type PlayerInternal__125183894 =
+  {
+    var gamesCompleted : Nat;
+    var points : Points__346056787;
+    userId : UserId__154966397;
+    var username : Text
+  };
+type Points__346056787 = Points__40835858;
+type Points__40835858 = Nat;
+type Timestamp__301639476 = Int;
+type Timestamp__535351692 = Timestamp__301639476;
+type UserId__154966397 = UserId__158757552;
+type UserId__158757552 = Text;
+type UserId__609471970 = UserId__158757552;
+type WishlistEntry__963518328 =
+  {addedAt : Timestamp__535351692; gameId : GameId__975229555};
+actor {
+  stable playerStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?PlayerInternal__125183894]];
+      var elementIndex : Nat__490723111
+    };
+  stable wishlistStore :
+    {
+      var root :
+        Node__46230540<UserId__609471970,
+                        List__415060402<WishlistEntry__963518328>>;
+      var size : Nat__490723111
+    }
+};

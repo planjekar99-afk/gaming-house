@@ -1,0 +1,25 @@
+{
+  "overview": "Gaming House is a dark, neon-lit gaming platform themed around criminal action and street life. It features a game directory, gaming news, user accounts with wishlists, a global search bar, and a competitive leaderboard — all deployed on the Internet Computer.",
+  "features": [
+    "Dark neon-lit design with criminal action theme",
+    "Game directory with category filtering (Action, Strategy, Casual, Multiplayer, Indie, RPG)",
+    "Free trial and paid full version for every game",
+    "Gaming news section with article pages",
+    "User accounts via Internet Identity with wishlists",
+    "Global search bar with live dropdown suggestions and full results page",
+    "Leaderboard showing top players ranked by earned points",
+    "Profile page with wishlist, rank, and account info"
+  ],
+  "category": "gaming",
+  "tags": [
+    "gaming",
+    "leaderboard",
+    "user-accounts",
+    "search",
+    "wishlist",
+    "internet-identity",
+    "dark-theme",
+    "neon"
+  ],
+  "last_updated": "2026-04-26T06:46:05.362Z"
+}
